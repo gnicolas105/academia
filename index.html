@@ -3,17 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cursos de iluminación, audio y visuales para shows en vivo, en español.">
 <title>Academia japo.ok — Luces, audio y visuales</title>
 <link rel="stylesheet" href="estilo.css">
+<script>if (location.hash.startsWith("#/")) location.replace("campus.html" + location.hash);</script>
 </head>
-<body>
+<body class="web">
 <header>
-  <a class="marca" href="#/"><img src="logo.png" alt="JAPO.OK"><span>Academia</span></a>
-  <nav><a href="#/">Cursos</a><a href="#/completo">Curso completo</a><a href="#/clases">Clases particulares</a></nav>
+  <a class="marca" href="index.html"><img src="logo.png" alt="JAPO.OK"><span>Academia</span></a>
+  <nav><a href="#cursos">Cursos</a><a href="#sobre">Quién enseña</a><a href="#preguntas">Preguntas</a><a class="boton" href="campus.html">Entrar al campus</a></nav>
 </header>
-<main id="app"></main>
+
+<section class="heroe">
+  <div>
+    <small>Formación para el espectáculo</small>
+    <h1>Aprendé lo que pasa detrás del show.</h1>
+    <p>Cursos de iluminación, audio y visuales, explicados paso a paso y en español.</p>
+    <a class="boton" href="#cursos">Ver cursos</a> <a class="boton borde" href="campus.html#/curso/grandma2/1">Empezar gratis</a>
+  </div>
+</section>
+
+<div class="franja">
+  <div><b>Desde tu casa</b><span>Practicás en tu propia computadora</span></div>
+  <div><b>A tu ritmo</b><span>Clases grabadas, sin horarios</span></div>
+  <div><b>Desde cero</b><span>El primer curso es gratis</span></div>
+  <div><b>Con ayuda</b><span>Clases particulares de grandMA2</span></div>
+</div>
+
+<main>
+  <h2 class="titulo" id="cursos">Cursos</h2>
+  <div class="grilla">
+    <a class="tarjeta" href="campus.html#/curso/grandma2/1">
+      <div class="tapa"><img src="https://i.ytimg.com/vi/s66XR1QHeWM/mqdefault.jpg" alt=""><em class="chapa">Gratis</em></div>
+      <small>Iluminación</small><h2>grandMA2 onPC desde cero</h2><p>Escenas, fades, efectos, MAtricks y móviles, sin consola.</p><span class="mas">Más información →</span></a>
+    <a class="tarjeta" href="campus.html#/completo">
+      <div class="tapa tapa-texto"><em class="chapa paga">Curso pago</em><b>SHOW<br>COMPLETO</b></div>
+      <small>Iluminación</small><h2>Armá un show completo</h2><p>De la hoja en blanco a un show sincronizado con la música.</p><span class="mas">Más información →</span></a>
+    <div class="tarjeta apagada"><div class="tapa"><span>Próximamente</span></div>
+      <small>Audio en vivo</small><h2>Sonido en vivo</h2><p>Encendido, ganancia, micrófonos y problemas típicos.</p></div>
+    <div class="tarjeta apagada"><div class="tapa"><span>Próximamente</span></div>
+      <small>Visuales</small><h2>Pantallas LED</h2><p>Resolución, brillo y contenido para que se vea bien.</p></div>
+  </div>
+
+  <section class="sobre" id="sobre">
+    <img src="japo.jpg" alt="japo.ok con intercom en un show" loading="lazy">
+    <div>
+      <small>Quién enseña</small>
+      <h2>japo.ok</h2>
+      <p>Técnico en iluminación y sonido para shows en vivo. Enseño con lo que se usa en el trabajo: el rider, el patch, los tiempos cortos y los errores que aparecen en el momento.</p>
+      <a class="boton borde" href="https://www.instagram.com/detrasdelshow.ok/" target="_blank" rel="noopener">Seguime en Instagram</a>
+    </div>
+  </section>
+
+  <h2 class="titulo">Cómo funciona</h2>
+  <ol class="pasos">
+    <li><b>1</b><h3>Empezá gratis</h3><p>Entrá al campus y mirá el curso desde cero.</p></li>
+    <li><b>2</b><h3>Practicá</h3><p>Repetí cada paso en grandMA2 onPC, en tu computadora.</p></li>
+    <li><b>3</b><h3>Armá tu show</h3><p>Sumate al curso completo y terminá con un show propio.</p></li>
+  </ol>
+
+  <h2 class="titulo" id="preguntas">Preguntas</h2>
+  <details><summary>¿Necesito una consola?</summary><p>No. Se practica con grandMA2 onPC en tu computadora.</p></details>
+  <details><summary>¿Las clases son en vivo?</summary><p>Los cursos son grabados. Las clases particulares son online y en vivo.</p></details>
+  <details><summary>¿Cómo me inscribo al curso pago?</summary><p>Escribime por Instagram y coordinamos.</p></details>
+
+  <section class="portada">
+    <h1>Tu primer show programado empieza acá.</h1>
+    <a class="boton" href="campus.html">Entrar al campus</a>
+  </section>
+</main>
+
+<a class="flotante boton" href="https://www.instagram.com/detrasdelshow.ok/" target="_blank" rel="noopener">Consultar</a>
 <footer>Contenido propio de japo.ok · <a href="https://www.youtube.com/@japo_ok" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/detrasdelshow.ok/" target="_blank" rel="noopener">Instagram</a></footer>
-<script src="cursos.js"></script>
-<script src="app.js"></script>
 </body>
 </html>

@@ -7,21 +7,23 @@ const mini = (v) => `https://i.ytimg.com/vi/${v}/mqdefault.jpg`;
 
 function inicio() {
   app.innerHTML = `
-    <section class="portada">
-      <h1>Aprendé lo que pasa detrás del show</h1>
-      <p>Cursos de iluminación, audio y visuales, explicados paso a paso y en español.</p>
-      <a class="boton" href="#/curso/grandma2/1">Empezar gratis</a>
-    </section>
-    <a class="destacado" href="#/completo"><div><small>Nuevo · Curso completo</small><h2>${PAGO.titulo}</h2><p>${PAGO.bajada}</p></div><span class="boton">Ver el curso</span></a>
-    <div class="grilla">${CURSOS.map(tarjeta).join("")}</div>`;
+    <section class="banner"><h1>Campus virtual</h1><p>Entrá a un curso y seguí donde lo dejaste.</p></section>
+    <h2 class="titulo">Cursos</h2>
+    <div class="grilla">${tarjetaPaga()}${CURSOS.map(tarjeta).join("")}</div>`;
+}
+
+function tarjetaPaga() {
+  return `<a class="tarjeta" href="#/completo">
+    <div class="tapa tapa-texto"><em class="chapa paga">Curso pago</em><b>SHOW<br>COMPLETO</b></div>
+    <small>${PAGO.modulos.length} módulos</small><h2>${PAGO.titulo}</h2><p>${PAGO.bajada}</p><small>Instructor: japo.ok</small></a>`;
 }
 
 function tarjeta(c) {
   const hay = c.clases.length;
   const cuerpo = `
-    <div class="tapa">${hay ? `<img src="${mini(c.clases[0].video)}" alt="">` : "<span>Próximamente</span>"}</div>
-    <small>${c.area}</small><h2>${c.titulo}</h2><p>${c.resumen}</p>
-    ${hay ? `<div class="barra"><i style="width:${porc(c)}%"></i></div><small>${hay} clases · ${porc(c)}% visto · Gratis</small>` : ""}`;
+    <div class="tapa">${hay ? `<img src="${mini(c.clases[0].video)}" alt=""><em class="chapa">Gratis</em>` : "<span>Próximamente</span>"}</div>
+    <small>${c.area}${hay ? ` · ${hay} lecciones` : ""}</small><h2>${c.titulo}</h2><p>${c.resumen}</p>
+    ${hay ? `<div class="barra"><i style="width:${porc(c)}%"></i></div><small>${porc(c)}% visto · Instructor: japo.ok</small>` : ""}`;
   return hay ? `<a class="tarjeta" href="#/curso/${c.id}/1">${cuerpo}</a>` : `<div class="tarjeta apagada">${cuerpo}</div>`;
 }
 
