@@ -67,8 +67,7 @@ nav .boton{padding:6px 16px}
 .tapa-texto{background:linear-gradient(135deg,#3a2470,#0f3f5c);text-align:center}
 .tapa-texto b{font-size:30px;line-height:1.1;letter-spacing:2px}
 .mas{display:block;color:#46c8ff;font-size:14px;margin-top:10px}
-.sobre{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:center;margin-top:56px}
-.sobre img{width:100%;border-radius:16px}
+.sobre{margin-top:56px;max-width:720px}
 .sobre h2{font-size:32px;margin-bottom:10px}
 .sobre p{color:#a9aec0;margin-bottom:18px}
 ol.pasos{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
@@ -79,4 +78,4 @@ ol.pasos{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minm
 .banner{border-radius:16px;padding:48px 28px;background:linear-gradient(90deg,#0e0f14cc,#0e0f1444),url(portada.jpg) center 25%/cover}
 .banner h1{font-size:34px}
 [id]{scroll-margin-top:16px}
-@media(max-width:780px){.franja{grid-template-columns:1fr 1fr}.sobre{grid-template-columns:1fr}.heroe{background-position:65% 30%}}
+@media(max-width:780px){.franja{grid-template-columns:1fr 1fr}.heroe{background-position:65% 30%}}
